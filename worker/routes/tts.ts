@@ -4,8 +4,8 @@ import { Environment } from '../environment'
 /**
  * Text-to-speech proxy.
  *
- * The browser's built-in `speechSynthesis` is free and is the default. This
- * route is the optional upgrade: it calls OpenAI's cheapest TTS model
+ * This is the tutor's only voice; the client deliberately has no browser
+ * `speechSynthesis` fallback. It calls OpenAI's cheapest TTS model
  * (`gpt-4o-mini-tts`, roughly $0.015 per minute of audio) and streams the
  * MP3 straight back to the browser. The API key never leaves the worker.
  */

@@ -4,8 +4,9 @@ import type { VoiceController } from '../voice/VoiceController'
 /**
  * Replays a scripted "load balancer" lesson through the real action pipeline.
  *
- * Open the app with `?demo` to see (and hear) the experience without any API
- * key. The actions are the same kinds a model emits: `message` (spoken) and
+ * Open the app with `?demo` to see the experience without a model API key.
+ * The spoken lines still go through `/tts`, so hearing them needs
+ * `OPENAI_API_KEY`. The actions are the same kinds a model emits: `message` (spoken) and
  * `create` (drawn). Only the source is different: a script instead of a model.
  */
 export async function runDemoLesson(agent: TldrawAgent, controller: VoiceController) {
