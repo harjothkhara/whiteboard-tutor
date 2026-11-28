@@ -44,10 +44,11 @@ Paste or say a URL and the tutor reads it before answering: "walk me through htt
 
 The ☰ button in the chat header opens the boards drawer. Every board has its own canvas and its own chat history, saved in your browser.
 
-- **+ Board** makes a new empty board and opens it. **+ Folder** makes a folder.
+- **+ Board** makes a new empty board and opens it. **+ Folder** makes a folder. The **+** next to a folder makes a new board inside that folder.
 - Double-click a board or folder name to rename it.
 - Use the small dropdown on a board to move it into a folder, for example a folder called "Algorithms" holding "Dijkstra" and "Linked lists".
-- The trash icon deletes a board and its drawing and chat. The last board can't be deleted.
+- The trash icon on a board deletes it and its drawing and chat. The last board can't be deleted.
+- The trash icon on a folder deletes only the folder. Its boards move to the top level and keep their drawings and chats.
 
 ## How it works
 
