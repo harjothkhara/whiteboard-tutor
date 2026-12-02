@@ -81,7 +81,7 @@ There is no browser-voice fallback on purpose. If the OpenAI voice call fails, t
 
 ## Deploy
 
-The backend is a Cloudflare Worker with a SQLite Durable Object (one per browser session), which works on the free plan. Build, deploy, then set the keys as secrets:
+The backend is a Cloudflare Worker with a SQLite Durable Object (one per browser tab), which works on the free plan. Build, deploy, then set the keys as secrets:
 
 ```bash
 npm run deploy

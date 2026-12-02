@@ -2,7 +2,8 @@
  * Small wrapper around fetch for the worker's API routes.
  *
  * Adds the access token (if the deployment requires one) and a per-tab
- * session id so each browser gets its own Durable Object on the worker.
+ * session id (kept in sessionStorage) so each browser tab gets its own Durable
+ * Object on the worker.
  */
 
 const TOKEN_KEY = 'whiteboard-tutor:access-token'
