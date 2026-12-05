@@ -123,6 +123,7 @@ worker/routes/transcribe.ts              proxy to gpt-4o-mini-transcribe
 worker/routes/fetchLink.ts               reads GitHub PRs/issues via the API, other pages as plain text
 worker/auth.ts                           ACCESS_TOKEN and ALLOWED_ORIGINS checks for every API route
 worker/do/AgentService.ts                emits a `{ usage }` event after each request
+worker/do/normalizeModelText.ts          turns stray prose or `[ACTION]:` replies into parseable actions
 ```
 
 Everything else is the starter kit as shipped. Its README covers parts, actions, modes and custom shapes: https://tldraw.dev/starter-kits/agent.
