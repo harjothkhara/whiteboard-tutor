@@ -110,7 +110,8 @@ export class AgentService {
 		}
 
 		// Prefill the assistant turn to force the JSON start, where the model allows it.
-		// Opus 4.7+ and Sonnet 4.6 reject last-assistant-turn prefills (400), so skip it there.
+		// Opus 4.6+ and Sonnet 4.6+ reject last-assistant-turn prefills (400); `supportsPrefill`
+		// in shared/models.ts marks which models accept one, so skip it everywhere else.
 		if (modelDefinition.supportsPrefill) {
 			messages.push({
 				role: 'assistant',
