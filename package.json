@@ -18,7 +18,7 @@
 		"@ai-sdk/anthropic": "^2.0.80",
 		"@ai-sdk/google": "^2.0.74",
 		"@ai-sdk/openai": "^2.0.106",
-		"@cloudflare/vite-plugin": "^1.29.1",
+		"@cloudflare/vite-plugin": "^1.72.1",
 		"@google/generative-ai": "^0.24.1",
 		"@tldraw/tlschema": "^5.4.2",
 		"@worker-tools/json-stream": "^0.1.0-pre.12",
@@ -29,7 +29,7 @@
 		"react-dom": "^19.2.1",
 		"react-markdown": "^10.1.0",
 		"tldraw": "^5.4.2",
-		"wrangler": "^4.75.0",
+		"wrangler": "^4.171.0",
 		"zod": "^4.1.8"
 	},
 	"devDependencies": {
